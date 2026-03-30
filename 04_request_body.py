@@ -40,7 +40,7 @@ class Item(BaseModel):
     - price: 必須
     - tax: オプション（デフォルト値 None）
     """
-    name: str
+    name: str 
     description: str | None = None
     price: float
     tax: float | None = None
